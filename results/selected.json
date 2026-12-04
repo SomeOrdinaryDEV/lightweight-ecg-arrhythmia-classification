@@ -1,0 +1,9 @@
+{
+  "A": {
+    "loss": "focal",
+    "rr": "ratios"
+  },
+  "B": {
+    "loss": "wce_sqrt"
+  }
+}

@@ -1,0 +1,30 @@
+[1/18] A_lite_mitbih_rr-all_wce_s0
+[2/18] A_lite_mitbih_rr-all_wce_s1
+[3/18] A_lite_mitbih_rr-all_wce_sqrt_s0
+[4/18] A_lite_mitbih_rr-all_wce_sqrt_s1
+[5/18] A_lite_mitbih_rr-all_focal_s0
+[6/18] A_lite_mitbih_rr-all_focal_s1
+[7/18] A_lite_mitbih_rr-ratios_wce_s0
+[8/18] A_lite_mitbih_rr-ratios_wce_s1
+[9/18] A_lite_mitbih_rr-ratios_wce_sqrt_s0
+[10/18] A_lite_mitbih_rr-ratios_wce_sqrt_s1
+[11/18] A_lite_mitbih_rr-ratios_focal_s0
+[12/18] A_lite_mitbih_rr-ratios_focal_s1
+[13/18] B_lite_ptbxl_wce_s0
+[14/18] B_lite_ptbxl_wce_s1
+[15/18] B_lite_ptbxl_wce_sqrt_s0
+[16/18] B_lite_ptbxl_wce_sqrt_s1
+[17/18] B_lite_ptbxl_focal_s0
+[18/18] B_lite_ptbxl_focal_s1
+
+VALIDATION macro-F1 (mean over seeds)
+  task A  rr=ratios loss=focal     0.5650  [0.5556 0.5743]
+  task A  rr=all    loss=wce       0.5630  [0.5621 0.564 ]
+  task A  rr=all    loss=wce_sqrt  0.5592  [0.5615 0.5568]
+  task A  rr=ratios loss=wce       0.5586  [0.5448 0.5724]
+  task A  rr=ratios loss=wce_sqrt  0.5541  [0.5523 0.5558]
+  task A  rr=all    loss=focal     0.5536  [0.5512 0.556 ]
+  task B  rr=-      loss=wce_sqrt  0.7795  [0.775  0.7839]
+  task B  rr=-      loss=wce       0.7715  [0.7715 0.7715]
+  task B  rr=-      loss=focal     0.7705  [0.7662 0.7748]
+chosen: {'A': {'loss': 'focal', 'rr': 'ratios'}, 'B': {'loss': 'wce_sqrt'}}

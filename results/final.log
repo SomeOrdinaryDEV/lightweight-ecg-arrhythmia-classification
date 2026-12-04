@@ -1,0 +1,56 @@
+[3/32] A_lite_mitbih_rr-ratios_focal_s2
+[4/32] A_lite_mitbih_rr-ratios_focal_s3
+[5/32] A_lite_mitbih_rr-ratios_focal_s4
+[6/32] B_lite_mitbih_wce_sqrt_s0
+[8/32] B_lite_both_wce_sqrt_s0
+[9/32] B_lite_mitbih_wce_sqrt_s1
+[11/32] B_lite_both_wce_sqrt_s1
+[12/32] B_lite_mitbih_wce_sqrt_s2
+[13/32] B_lite_ptbxl_wce_sqrt_s2
+[14/32] B_lite_both_wce_sqrt_s2
+[15/32] B_lite_mitbih_wce_sqrt_s3
+[16/32] B_lite_ptbxl_wce_sqrt_s3
+[17/32] B_lite_both_wce_sqrt_s3
+[18/32] B_lite_mitbih_wce_sqrt_s4
+[19/32] B_lite_ptbxl_wce_sqrt_s4
+[20/32] B_lite_both_wce_sqrt_s4
+[21/32] A_ref_mitbih_rr-ratios_focal_s0
+[22/32] A_ref_mitbih_rr-ratios_focal_s1
+[23/32] A_ref_mitbih_rr-ratios_focal_s2
+[24/32] B_ref_mitbih_wce_sqrt_s0
+[25/32] B_ref_ptbxl_wce_sqrt_s0
+[26/32] B_ref_both_wce_sqrt_s0
+[27/32] B_ref_mitbih_wce_sqrt_s1
+[28/32] B_ref_ptbxl_wce_sqrt_s1
+[29/32] B_ref_both_wce_sqrt_s1
+[30/32] B_ref_mitbih_wce_sqrt_s2
+[31/32] B_ref_ptbxl_wce_sqrt_s2
+[32/32] B_ref_both_wce_sqrt_s2
+# Results (test sets, mean ± std over seeds)
+
+Macro-F1 headline; per-class F1 below. `raw` = argmax, `tuned` = per-class offsets fitted on the training source's validation set.
+
+## Task A
+
+| Model | Train | Test | Seeds | Macro-F1 raw | Macro-F1 tuned | AUROC | N F1 (tuned) | S F1 (tuned) | V F1 (tuned) | F F1 (tuned) | Baseline RF | Target |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| lite (51,752 p) | mitbih | mitbih | 5 | 0.450 ± 0.021 | 0.446 ± 0.015 | 0.743 ± 0.044 | 0.942 ± 0.008 | 0.142 ± 0.010 | 0.700 ± 0.059 | 0.001 ± 0.001 | 0.454 | macro-F1 0.55-0.65, S >= 0.4-0.5, V >= 0.85 |
+| ref (3,305,544 p) | mitbih | mitbih | 3 | 0.454 ± 0.008 | 0.425 ± 0.008 | 0.722 ± 0.041 | 0.908 ± 0.018 | 0.124 ± 0.013 | 0.666 ± 0.038 | 0.003 ± 0.001 | 0.454 | macro-F1 0.55-0.65, S >= 0.4-0.5, V >= 0.85 |
+
+## Task B
+
+| Model | Train | Test | Seeds | Macro-F1 raw | Macro-F1 tuned | AUROC | SINUS F1 (tuned) | AF F1 (tuned) | VE F1 (tuned) | SVE F1 (tuned) | Baseline RF | Target |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| lite (100,388 p) | both | mitbih | 5 | 0.721 ± 0.021 | 0.731 ± 0.039 | 0.961 ± 0.013 | 0.971 ± 0.001 | 0.823 ± 0.043 | 0.828 ± 0.036 | 0.301 ± 0.146 |  |  |
+| lite (100,388 p) | both | ptbxl | 5 | 0.770 ± 0.019 | 0.764 ± 0.021 | 0.978 ± 0.004 | 0.974 ± 0.003 | 0.864 ± 0.008 | 0.768 ± 0.025 | 0.451 ± 0.054 |  |  |
+| lite (100,388 p) | mitbih | mitbih | 5 | 0.423 ± 0.029 | 0.443 ± 0.030 | 0.804 ± 0.039 | 0.861 ± 0.049 | 0.173 ± 0.084 | 0.531 ± 0.032 | 0.208 ± 0.030 | 0.567 | macro-F1 0.65-0.75 |
+| lite (100,388 p) | mitbih | ptbxl | 5 | 0.464 ± 0.034 | 0.480 ± 0.040 | 0.880 ± 0.031 | 0.930 ± 0.031 | 0.291 ± 0.055 | 0.500 ± 0.053 | 0.201 ± 0.067 | 0.52 | macro-F1 0.55-0.65 |
+| lite (100,388 p) | ptbxl | mitbih | 5 | 0.715 ± 0.017 | 0.705 ± 0.019 | 0.957 ± 0.013 | 0.962 ± 0.003 | 0.793 ± 0.027 | 0.783 ± 0.058 | 0.281 ± 0.103 | 0.645 | macro-F1 0.65-0.70 |
+| lite (100,388 p) | ptbxl | ptbxl | 5 | 0.761 ± 0.005 | 0.760 ± 0.008 | 0.978 ± 0.003 | 0.975 ± 0.002 | 0.866 ± 0.008 | 0.783 ± 0.025 | 0.418 ± 0.015 | 0.695 | macro-F1 0.75-0.80 |
+| ref (3,305,284 p) | both | mitbih | 3 | 0.775 ± 0.008 | 0.772 ± 0.004 | 0.987 ± 0.001 | 0.982 ± 0.002 | 0.906 ± 0.030 | 0.864 ± 0.031 | 0.335 ± 0.051 |  |  |
+| ref (3,305,284 p) | both | ptbxl | 3 | 0.787 ± 0.005 | 0.786 ± 0.009 | 0.984 ± 0.003 | 0.977 ± 0.001 | 0.903 ± 0.009 | 0.811 ± 0.005 | 0.452 ± 0.043 |  |  |
+| ref (3,305,284 p) | mitbih | mitbih | 3 | 0.403 ± 0.015 | 0.475 ± 0.020 | 0.738 ± 0.026 | 0.789 ± 0.041 | 0.261 ± 0.077 | 0.518 ± 0.014 | 0.332 ± 0.119 | 0.567 | macro-F1 0.65-0.75 |
+| ref (3,305,284 p) | mitbih | ptbxl | 3 | 0.374 ± 0.008 | 0.397 ± 0.005 | 0.781 ± 0.046 | 0.861 ± 0.020 | 0.237 ± 0.039 | 0.335 ± 0.030 | 0.153 ± 0.014 | 0.52 | macro-F1 0.55-0.65 |
+| ref (3,305,284 p) | ptbxl | mitbih | 3 | 0.773 ± 0.034 | 0.780 ± 0.031 | 0.985 ± 0.003 | 0.979 ± 0.002 | 0.865 ± 0.017 | 0.888 ± 0.012 | 0.388 ± 0.107 | 0.645 | macro-F1 0.65-0.70 |
+| ref (3,305,284 p) | ptbxl | ptbxl | 3 | 0.792 ± 0.008 | 0.793 ± 0.009 | 0.980 ± 0.005 | 0.976 ± 0.001 | 0.901 ± 0.014 | 0.825 ± 0.006 | 0.470 ± 0.035 | 0.695 | macro-F1 0.75-0.80 |
+

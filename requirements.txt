@@ -1,0 +1,19 @@
+# Core
+numpy
+scipy
+pandas
+# ECG I/O and signal processing
+wfdb
+neurokit2
+# Deep learning
+torch
+# Compression / deployment
+onnx
+onnxruntime
+# Evaluation and plots
+scikit-learn
+matplotlib
+tqdm
+# Notebooks and demo
+jupyter
+streamlit

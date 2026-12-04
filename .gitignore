@@ -1,0 +1,15 @@
+# environment and data (download instructions in README)
+.venv/
+data/
+# per-run outputs; the best checkpoints live in models/
+results/runs/
+*.onnx
+*.pt
+!models/*.pt
+# course slides (contain personal details)
+*.pdf
+# misc
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
